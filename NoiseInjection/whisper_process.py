@@ -49,7 +49,7 @@ def main():
     # 加载模型和处理器
     print("加载模型和处理器...")
     processor = WhisperProcessor.from_pretrained(model_path)
-    model = WhisperForConditionalGeneration.fr、】
+    model = WhisperForConditionalGeneration.fr
     
     model.generation_config = generation_config
 

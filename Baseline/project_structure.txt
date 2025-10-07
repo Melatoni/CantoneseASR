@@ -1,0 +1,47 @@
+asr_correction_system/
+├── api/
+│   ├── __init__.py
+│   ├── app.py
+│   ├── routes.py
+│   ├── schemas.py
+│   └── controllers.py
+├── config/
+│   ├── __init__.py
+│   ├── settings.py
+│   └── model_configs.py
+├── data/
+│   ├── __init__.py
+│   ├── loader.py
+│   ├── processor.py
+│   └── validator.py
+├── models/
+│   ├── __init__.py
+│   ├── base.py
+│   ├── api_models.py
+│   ├── local_models.py
+│   └── manager.py
+├── services/
+│   ├── __init__.py
+│   ├── correction.py
+│   ├── evaluation.py
+│   └── experiment.py
+├── utils/
+│   ├── __init__.py
+│   ├── audio.py
+│   ├── metrics.py
+│   ├── helpers.py
+│   └── logger.py
+├── prompts/
+│   ├── __init__.py
+│   └── templates.py
+├── tests/
+│   ├── __init__.py
+│   ├── test_api.py
+│   ├── test_models.py
+│   └── test_utils.py
+├── results/
+├── .env.example
+├── requirements.txt
+├── main.py
+├── run_api.py
+└── README.md
